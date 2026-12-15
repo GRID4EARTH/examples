@@ -26,6 +26,14 @@ TIMEOUT = 1800  # seconds per cell
 # Expected results: regular expressions that must match the text printed by the notebook.
 # Numbers are checked to the precision given (the data are version 0 and may be replaced).
 EXPECT = {
+    "01-sentinel-2-xarray-dask": [
+        r"level-11 cell 2863638: 262,144 cells at level 20, in 1 chunk",
+        r"67,108,864 cells in 256 chunks",
+        r"synchronous: mean NDVI 0\.43\d\d",
+        r"threads: mean NDVI 0\.43\d\d",
+        r"b04: identical \(NaN counted as equal\): True",
+        r"b08: identical \(NaN counted as equal\): True",
+    ],
     "02-mixing-products-on-one-grid": [
         r"Sentinel-2: 65,536 cells, OLCI: 65,536 cells, SLSTR: 65,536 cells, elevation: 65,536 cells",
         r"ERA5: level 7, nested, WGS84, 24 times",

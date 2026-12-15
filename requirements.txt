@@ -1,4 +1,6 @@
 xarray>=2025.1
+# lazy, parallel reads and computations (notebook 01-sentinel-2-xarray-dask)
+dask[array]
 zarr>=3.1
 numcodecs>=0.16
 fsspec
